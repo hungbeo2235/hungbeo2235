@@ -1,1 +1,5 @@
-# hungbeo
+- 👋 Hi, I'm **Nguyen Ba Hung**
+- 🎓 Student / Aspiring **AI & Computer Vision Engineer** 
+- 🛠️ **Core Expertise:** Developing Computer Vision solutions (Pose Estimation, Action Recognition, Image Classification).
+- 💻 **Tech Stack:** Python, PyTorch, TensorFlow, OpenCV, MediaPipe, C#, SQL.
+- ⚡ Experienced in building deep learning pipelines for image and real-time video processing.
